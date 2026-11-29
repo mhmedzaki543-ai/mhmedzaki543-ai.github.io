@@ -263,10 +263,6 @@
     "ar": "شهادة TOT (تدريب المدربين)",
     "en": "TOT (Training of Trainers)"
   },
-  "creds.legend": {
-    "ar": "TVTC: المؤسسة العامة للتدريب التقني والمهني",
-    "en": "TVTC: Technical and Vocational Training Corporation"
-  },
   "stats.1": {
     "ar": "متدرب",
     "en": "Trainees"
@@ -282,5 +278,9 @@
   "connect.kicker": {
     "ar": "تواصل معي",
     "en": "Connect with me"
+  },
+  "creds.4": {
+    "ar": "شهادة APTD – ATD",
+    "en": "APTD, ATD"
   }
 }
