@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Medhat — Trainer &amp; L&amp;D Specialist</title>
+<meta name="description" content="Mohamed Medhat — HR, Sales & Customer Service Trainer and Learning & Development Specialist">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Almarai:wght@300;400;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --night: #181512;
+    --night-2: #14110e;
+    --panel: #221d17;
+    --line: #3a3226;
+    --gold: #d3a94e;
+    --gold-deep: #b8912f;
+    --ivory: #efe6d2;
+    --muted: #a79a83;
+    --light-strip: #f5efe2;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Almarai', 'Space Grotesk', system-ui, sans-serif;
+    background: var(--night);
+    color: var(--ivory);
+    line-height: 1.9;
+  }
+  html[lang="en"] body { font-family: 'Space Grotesk', 'Almarai', system-ui, sans-serif; }
+  .display { font-family: 'Aref Ruqaa', 'Cormorant Garamond', serif; }
+  html[lang="en"] .display { font-family: 'Cormorant Garamond', 'Aref Ruqaa', serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .marquee-track { animation: none !important; }
+    .glow { animation: none !important; }
+  }
+
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(24,21,18,.88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 13px; padding-bottom: 13px;
+  }
+  .brand { font-family: 'Aref Ruqaa', 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.35rem; color: var(--gold); }
+  html[lang="en"] .brand { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; }
+  nav .nav-right { display: flex; align-items: center; gap: 20px; }
+  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 400; font-size: .92rem; transition: color .2s; }
+  nav a:hover { color: var(--gold); }
+  .lang-toggle {
+    border: 1px solid var(--gold); background: transparent;
+    color: var(--gold); font-weight: 700; font-size: .8rem;
+    border-radius: 999px; padding: 5px 16px; cursor: pointer;
+    font-family: inherit; transition: background .2s, color .2s;
+  }
+  .lang-toggle:hover { background: var(--gold); color: var(--night); }
+
+  .hero {
+    text-align: center;
+    padding: 84px 22px 72px;
+    position: relative; overflow: hidden;
+    background: radial-gradient(ellipse at 50% -20%, #2b2318, var(--night) 65%);
+  }
+  .glow {
+    position: absolute; width: 420px; height: 420px; border-radius: 50%;
+    top: 40px; left: 50%; transform: translateX(-50%);
+    background: radial-gradient(circle, rgba(211,169,78,.14), transparent 65%);
+    animation: glow-pulse 6s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes glow-pulse { 0%,100% { opacity: .7; } 50% { opacity: 1; } }
+  .avatar {
+    width: 196px; height: 196px; border-radius: 50%;
+    margin: 0 auto 26px;
+    border: 2px solid var(--gold);
+    box-shadow: 0 0 60px rgba(211,169,78,.22);
+    overflow: hidden; position: relative; z-index: 2;
+  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .hero h1 { font-size: 3rem; font-weight: 700; position: relative; z-index: 2; }
+  html[lang="en"] .hero h1 { font-size: 3.2rem; }
+  .hero .roles { color: var(--gold); font-weight: 700; font-size: 1.05rem; margin: 10px 0 6px; position: relative; z-index: 2; }
+  .hero .tagline { color: var(--muted); max-width: 560px; margin: 8px auto 30px; font-size: 1rem; position: relative; z-index: 2; }
+  .btn {
+    display: inline-block; background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+    color: var(--night); padding: 13px 38px; border-radius: 999px;
+    text-decoration: none; font-weight: 800; font-size: .98rem;
+    transition: transform .2s, box-shadow .2s;
+    position: relative; z-index: 2; border: 0; cursor: pointer; font-family: inherit;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(211,169,78,.3); }
+  .btn.ghost {
+    background: transparent; color: var(--gold);
+    border: 1px solid var(--gold);
+  }
+  .btn.ghost:hover { background: rgba(211,169,78,.1); box-shadow: none; }
+
+  section { padding: 64px 0; }
+  section.alt { background: var(--night-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .sec-head { text-align: center; margin-bottom: 40px; }
+  .sec-head .kicker {
+    display: inline-block; color: var(--gold);
+    font-weight: 700; font-size: .8rem; letter-spacing: 1px;
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 18px; margin-bottom: 12px; background: var(--panel);
+  }
+  .sec-head h2 { font-size: 1.9rem; font-weight: 700; }
+  .sec-head h2.display { font-size: 2.1rem; }
+
+  .about p {
+    max-width: 700px; margin: 0 auto; text-align: center;
+    color: var(--muted); font-size: 1.06rem;
+  }
+
+  .grid { display: grid; gap: 16px; }
+  .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .card {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 16px; padding: 26px 22px;
+    transition: border-color .25s, transform .25s;
+  }
+  .card:hover { border-color: var(--gold-deep); transform: translateY(-3px); }
+  .card .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.6rem; font-weight: 700; color: var(--gold); line-height: 1.1;
+  }
+  .card .num small { font-size: 1.1rem; color: var(--gold-deep); }
+  .card h3 { font-size: 1.08rem; font-weight: 800; margin: 6px 0 8px; }
+  .card p { font-size: .92rem; color: var(--muted); }
+  .cert {
+    margin-top: 16px; text-align: center;
+    background: var(--panel); border: 1px dashed var(--gold-deep);
+    border-radius: 14px; padding: 18px 22px;
+    color: var(--muted); font-size: .95rem;
+  }
+  .cert b { color: var(--gold); font-weight: 800; }
+
+  .card .icon {
+    width: 46px; height: 46px; border-radius: 12px;
+    background: rgba(211,169,78,.12); color: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 14px;
+  }
+  .process { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
+  .step {
+    background: var(--night); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 14px; text-align: center; position: relative;
+  }
+  .step .n {
+    width: 30px; height: 30px; border-radius: 50%;
+    border: 1px solid var(--gold); color: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: .85rem; margin: 0 auto 10px;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .step b { font-size: .92rem; font-weight: 700; display: block; }
+  .step span { font-size: .78rem; color: var(--muted); }
+  .services-note { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 22px; }
+
+  .clients { overflow: hidden; }
+  .clients-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+    direction: ltr;
+  }
+  .client-tile {
+    background: #D6D1C7; border: 1px solid rgba(0,0,0,.08);
+    border-radius: 16px; aspect-ratio: 4/3;
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px;
+    transition: border-color .3s, transform .3s;
+  }
+  .client-tile:hover { border-color: rgba(211,169,78,.45); transform: translateY(-3px); }
+  .client-tile img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .chip {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 999px; padding: 10px 26px;
+    font-weight: 700; font-size: .98rem; color: var(--ivory);
+    transition: border-color .2s, color .2s;
+  }
+  .chip:hover { border-color: var(--gold); color: var(--gold); }
+
+  .contact { text-align: center; }
+  .contact .lead { color: var(--muted); max-width: 520px; margin: 0 auto 28px; }
+  .form {
+    max-width: 440px; margin: 0 auto 26px;
+    display: grid; gap: 12px;
+  }
+  .form input {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 999px; padding: 13px 22px;
+    color: var(--ivory); font-family: inherit; font-size: .95rem;
+    width: 100%; outline: none; transition: border-color .2s;
+    text-align: center;
+  }
+  .form input:focus { border-color: var(--gold); }
+  .form input::placeholder { color: #7a6f5c; }
+  .form .note { font-size: .8rem; color: var(--muted); }
+  .contact-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0; text-align: center;
+    color: var(--muted); font-size: .85rem;
+  }
+
+  @media (max-width: 720px) {
+    .grid.cols-2, .grid.cols-3, .process { grid-template-columns: 1fr; }
+    nav ul { display: none; }
+    .hero h1 { font-size: 2.3rem; }
+    html[lang="en"] .hero h1 { font-size: 2.4rem; }
+    .clients-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .client-tile { padding: 14px; border-radius: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand" data-key="brand" data-ar="محمد مدحت" data-en="Mohamed Medhat">Mohamed Medhat</div>
+    <div class="nav-right">
+      <ul>
+        <li><a href="#about" data-key="nav.about" data-ar="نبذة" data-en="About">About</a></li>
+        <li><a href="#experience" data-key="nav.experience" data-ar="خبراتي" data-en="Experience">Experience</a></li>
+        <li><a href="#services" data-key="nav.services" data-ar="خدماتي" data-en="Services">Services</a></li>
+        <li><a href="#clients" data-key="nav.clients" data-ar="عملائي" data-en="Clients">Clients</a></li>
+        <li><a href="#contact" data-key="nav.contact" data-ar="تواصل" data-en="Contact">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" id="langToggle" data-key="lang.toggle" data-ar="EN" data-en="عربي">عربي</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="glow"></div>
+  <div class="avatar"><img src="photo.jpg" alt="Mohamed Medhat" data-key-alt="hero.photoAlt" data-alt-ar="محمد مدحت" data-alt-en="Mohamed Medhat"></div>
+  <h1 class="display" data-key="hero.name" data-ar="محمد مدحت" data-en="Mohamed Medhat">Mohamed Medhat</h1>
+  <div class="roles">
+    <span data-key="hero.role1" data-ar="مدرّب موارد بشرية ومبيعات وخدمة عملاء" data-en="HR, Sales &amp; Customer Service Trainer">HR, Sales &amp; Customer Service Trainer</span>
+  </div>
+  <div class="roles" style="font-weight:400; font-size:.95rem; color:var(--muted);">
+    <span data-key="hero.role2" data-ar="أخصائي تعلّم وتطوير" data-en="Learning &amp; Development Specialist">Learning &amp; Development Specialist</span>
+  </div>
+  <p class="tagline" data-key="hero.tagline" data-ar="تدريب يصنع فرقًا — خبرة من قلب العمل اليومي تتحول إلى برامج عملية ترفع أداء فرقك." data-en="Training that makes a difference — hands-on experience turned into practical programs that raise your team's performance.">Training that makes a difference — hands-on experience turned into practical programs that raise your team's performance.</p>
+  <a class="btn" href="#contact" data-key="hero.cta" data-ar="اطلب استشارتك" data-en="Request a consultation">Request a consultation</a>
+</header>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker" data-key="about.kicker" data-ar="نبذة" data-en="About">About</div>
+      <h2 class="display" data-key="about.title" data-ar="من هو محمد مدحت؟" data-en="Who is Mohamed Medhat?">Who is Mohamed Medhat?</h2>
+    </div>
+    <p class="reveal" data-key="about.body" data-ar="مدرّب وأخصائي تعلّم وتطوير، بخبرة ٥ سنوات في تدريب الموارد البشرية، وأكثر من ١٠ سنوات في المبيعات وخدمة العملاء تدرّج فيها في أدوار قيادية كقائد فريق ومدير مبيعات وخدمة عملاء عبر قطاعات الضيافة والسياحة والمطاعم والكافيهات. يحوّل خبرته الميدانية إلى برامج تدريبية عملية: من تحليل الاحتياج التدريبي، إلى تصميم الحقيبة، إلى التقديم، إلى التقييم والمتابعة." data-en="A trainer and L&amp;D specialist with 5 years in HR training and over 10 years in sales and customer service, where he grew into leadership roles as team leader and sales &amp; customer service manager across hospitality, tourism, and F&amp;B. He turns hands-on experience into practical training programs: from training needs analysis, to instructional design, to delivery, to evaluation and follow-up.">A trainer and L&amp;D specialist with 5 years in HR training and over 10 years in sales and customer service, where he grew into leadership roles as team leader and sales &amp; customer service manager across hospitality, tourism, and F&amp;B. He turns hands-on experience into practical training programs: from training needs analysis, to instructional design, to delivery, to evaluation and follow-up.</p>
+  </div>
+</section>
+
+<section class="alt" id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker" data-key="exp.kicker" data-ar="خبراتي" data-en="Experience">Experience</div>
+      <h2 class="display" data-key="exp.title" data-ar="سنوات من العمل الحقيقي" data-en="Years of real work">Years of real work</h2>
+    </div>
+    <div class="grid cols-2">
+      <div class="card reveal">
+        <div class="num"><span data-key="exp.card1.num" data-ar="+١٠" data-en="10+">10+</span> <small data-key="exp.card1.unit" data-ar="سنوات" data-en="years">years</small></div>
+        <h3 data-key="exp.card1.title" data-ar="مبيعات وخدمة عملاء" data-en="Sales &amp; Customer Service">Sales &amp; Customer Service</h3>
+        <p data-key="exp.card1.body" data-ar="أدوار قيادية كقائد فريق ومدير مبيعات وخدمة عملاء عبر قطاعات مختلفة." data-en="Leadership roles as team leader and sales &amp; customer service manager across different sectors.">Leadership roles as team leader and sales &amp; customer service manager across different sectors.</p>
+      </div>
+      <div class="card reveal">
+        <div class="num"><span data-key="exp.card2.num" data-ar="٥" data-en="5">5</span> <small data-key="exp.card2.unit" data-ar="سنوات" data-en="years">years</small></div>
+        <h3 data-key="exp.card2.title" data-ar="تدريب الموارد البشرية" data-en="HR Training">HR Training</h3>
+        <p data-key="exp.card2.body" data-ar="تصميم وتقديم برامج تدريبية وتطوير فرق العمل." data-en="Designing and delivering training programs and developing teams.">Designing and delivering training programs and developing teams.</p>
+      </div>
+    </div>
+    <div class="cert reveal">
+      <span data-key="exp.cert.pre" data-ar="معتمد " data-en="Certified: ">Certified: </span><b>TOT</b><span data-key="exp.cert.post" data-ar=" (تدريب المدربين)" data-en=" (Training of Trainers)"> (Training of Trainers)</span>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker" data-key="services.kicker" data-ar="خدماتي" data-en="Services">Services</div>
+      <h2 class="display" data-key="services.title" data-ar="ماذا أقدّم" data-en="What I offer">What I offer</h2>
+    </div>
+    <div class="grid cols-3">
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+        <h3 data-key="services.s1.title" data-ar="تدريب المبيعات" data-en="Sales Training">Sales Training</h3>
+        <p data-key="services.s1.body" data-ar="برامج عملية ترفع مهارات البيع وتحوّل الفرص إلى نتائج." data-en="Practical programs that sharpen selling skills and turn opportunities into results.">Practical programs that sharpen selling skills and turn opportunities into results.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
+        <h3 data-key="services.s2.title" data-ar="تدريب خدمة العملاء" data-en="Customer Service Training">Customer Service Training</h3>
+        <p data-key="services.s2.body" data-ar="تجربة عميل مميزة: مهارات التواصل، وحل المشكلات، وبناء الولاء." data-en="A customer experience that stands out: communication skills, problem solving, and building loyalty.">A customer experience that stands out: communication skills, problem solving, and building loyalty.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <h3 data-key="services.s3.title" data-ar="تدريب الموارد البشرية" data-en="HR Training">HR Training</h3>
+        <p data-key="services.s3.body" data-ar="تطوير فرق العمل ورفع الجاهزية ببرامج مصممة وفق احتياجك." data-en="Developing teams and raising readiness with programs designed around your needs.">Developing teams and raising readiness with programs designed around your needs.</p>
+      </div>
+    </div>
+    <div class="process reveal">
+      <div class="step">
+        <div class="n">1</div>
+        <b data-key="services.step1.title" data-ar="تحليل الاحتياج" data-en="Needs analysis">Needs analysis</b>
+        <span data-key="services.step1.desc" data-ar="تحليل الاحتياجات التدريبية" data-en="Training needs analysis">Training needs analysis</span>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <b data-key="services.step2.title" data-ar="تصميم الحقيبة" data-en="Design">Design</b>
+        <span data-key="services.step2.desc" data-ar="تصميم الحقائب التدريبية" data-en="Instructional &amp; training-kit design">Instructional &amp; training-kit design</span>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <b data-key="services.step3.title" data-ar="التقديم" data-en="Delivery">Delivery</b>
+        <span data-key="services.step3.desc" data-ar="تقديم البرامج التدريبية" data-en="Delivering the programs">Delivering the programs</span>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <b data-key="services.step4.title" data-ar="التقييم" data-en="Evaluation">Evaluation</b>
+        <span data-key="services.step4.desc" data-ar="التقييم والمتابعة" data-en="Evaluation &amp; follow-up">Evaluation &amp; follow-up</span>
+      </div>
+    </div>
+    <p class="services-note reveal" data-key="services.note" data-ar="حلول تعلّم وتطوير متكاملة من البداية إلى النهاية، من اللقاء الأول حتى قياس الأثر." data-en="End-to-end learning &amp; development, from the first meeting to measuring impact.">End-to-end learning &amp; development, from the first meeting to measuring impact.</p>
+  </div>
+</section>
+
+<section class="clients alt" id="clients">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker" data-key="clients.kicker" data-ar="عملائي" data-en="Clients">Clients</div>
+      <h2 class="display" data-key="clients.title" data-ar="جهات عملت معها" data-en="Clients I've worked with">Clients I've worked with</h2>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="clients-grid reveal">
+      <div class="client-tile"><img src="clients-flat/hadaf.jpg" alt="هدف - صندوق تنمية الموارد البشرية"></div>
+      <div class="client-tile"><img src="clients-flat/bayt-abi-ali.jpg" alt="بيت أبي علي"></div>
+      <div class="client-tile"><img src="clients-flat/bilad-aseer.jpg" alt="بلاد عسير"></div>
+      <div class="client-tile"><img src="clients-flat/meqyal-al-jabal.jpg" alt="مقيال الجبل"></div>
+      <div class="client-tile"><img src="clients-flat/sahn-w-raghee.jpg" alt="صحن ورغيف"></div>
+      <div class="client-tile"><img src="clients-flat/square-house.jpg" alt="دوار المربع - Square House Cafe"></div>
+      <div class="client-tile"><img src="clients-flat/broasted-shack.jpg" alt="Broasted Shack"></div>
+      <div class="client-tile"><img src="clients-flat/jabal-hail.jpg" alt="جبل حائل"></div>
+    </div>
+  </div>
+</section>
+
+<section id="sectors">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker" data-key="sectors.kicker" data-ar="القطاعات" data-en="Sectors">Sectors</div>
+      <h2 class="display" data-key="sectors.title" data-ar="قطاعات درّبت فيها" data-en="Sectors I've trained in">Sectors I've trained in</h2>
+    </div>
+    <div class="chips reveal">
+      <span class="chip" data-key="sectors.1" data-ar="الضيافة" data-en="Hospitality">Hospitality</span>
+      <span class="chip" data-key="sectors.2" data-ar="السياحة" data-en="Tourism">Tourism</span>
+      <span class="chip" data-key="sectors.3" data-ar="المطاعم والكافيهات" data-en="F&amp;B — Restaurants &amp; Cafes">F&amp;B — Restaurants &amp; Cafes</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact alt" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker" data-key="contact.kicker" data-ar="تواصل" data-en="Contact">Contact</div>
+      <h2 class="display" data-key="contact.title" data-ar="لنعمل معًا" data-en="Let's work together">Let's work together</h2>
+    </div>
+    <p class="lead reveal" data-key="contact.lead" data-ar="اترك اسمك ورقمك وسأتواصل معك بنفسي." data-en="Leave your name and number and I'll call you myself.">Leave your name and number and I'll call you myself.</p>
+    <form class="form reveal" id="contactForm">
+      <input type="text" name="name" data-key-ph="contact.name.ph" data-ph-ar="اسمك" data-ph-en="Your name" placeholder="Your name">
+      <input type="tel" name="phone" required data-key-ph="contact.phone.ph" data-ph-ar="رقم الجوال" data-ph-en="Your phone number" placeholder="Your phone number">
+      <button class="btn" type="submit" id="formBtn" data-key="contact.submit" data-ar="إرسال" data-en="Send">Send</button>
+      <div class="note" id="formStatus" data-key="contact.note" data-ar="رقمك في أمان، وسيُستخدم فقط للتواصل معك." data-en="Your number is safe — it's only used to reach out to you.">Your number is safe — it's only used to reach out to you.</div>
+    </form>
+    <div class="contact-links reveal">
+      <a class="btn ghost" href="https://wa.me/966564599806" target="_blank" rel="noopener" data-key="contact.whatsapp" data-ar="واتساب" data-en="WhatsApp">WhatsApp</a>
+      <a class="btn ghost" href="mailto:Mhmedzaki543@gmail.com" data-key="contact.email" data-ar="البريد الإلكتروني" data-en="Email">Email</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" data-key="footer" data-ar="© محمد مدحت — جميع الحقوق محفوظة" data-en="© Mohamed Medhat — All rights reserved">© Mohamed Medhat — All rights reserved</div>
+</footer>
+
+<script>
+(function () {
+  var CONTENT = {};
+  var current = new URLSearchParams(location.search).get('lang') === 'ar' ? 'ar' : 'en';
+
+  function textFor(el, lang) {
+    var key = el.getAttribute('data-key');
+    if (key && CONTENT[key]) return CONTENT[key][lang];
+    return el.getAttribute('data-' + lang);
+  }
+
+  function applyLang(lang) {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    var t = CONTENT['meta.title'];
+    document.title = t ? t[lang] : (lang === 'ar' ? 'محمد مدحت — مدرّب وخبير تعلّم وتطوير' : 'Mohamed Medhat — Trainer & L&D Specialist');
+    document.querySelectorAll('[data-key],[data-ar]').forEach(function (el) {
+      var v = textFor(el, lang);
+      if (v != null) el.textContent = v;
+    });
+    document.querySelectorAll('[data-key-ph],[data-ph-ar]').forEach(function (el) {
+      var key = el.getAttribute('data-key-ph');
+      var v = (key && CONTENT[key]) ? CONTENT[key][lang] : el.getAttribute('data-ph-' + lang);
+      if (v != null) el.placeholder = v;
+    });
+    document.querySelectorAll('[data-key-alt],[data-alt-ar]').forEach(function (el) {
+      var key = el.getAttribute('data-key-alt');
+      var v = (key && CONTENT[key]) ? CONTENT[key][lang] : el.getAttribute('data-alt-' + lang);
+      if (v != null) el.alt = v;
+    });
+    try { history.replaceState(null, '', lang === 'ar' ? '?lang=ar' : location.pathname); } catch (e) {}
+  }
+
+  applyLang(current);
+  fetch('content.json').then(function (r) { return r.json(); }).then(function (c) {
+    CONTENT = c;
+    applyLang(current);
+  }).catch(function () {});
+
+  document.getElementById('langToggle').addEventListener('click', function () {
+    current = current === 'ar' ? 'en' : 'ar';
+    applyLang(current);
+  });
+
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var status = document.getElementById('formStatus');
+    var btn = document.getElementById('formBtn');
+    var msg = function (k) { return (CONTENT[k] && CONTENT[k][current]) || status.textContent; };
+    status.textContent = msg('contact.form.sending');
+    btn.disabled = true;
+    var data = new FormData(form);
+    data.append('_subject', 'New contact from the website');
+    fetch('https://formsubmit.co/ajax/Mhmedzaki543@gmail.com', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: data
+    }).then(function (r) {
+      if (!r.ok) throw new Error('bad status');
+      status.textContent = msg('contact.form.ok');
+      form.reset();
+    }).catch(function () {
+      status.textContent = msg('contact.form.err');
+    }).finally(function () {
+      btn.disabled = false;
+    });
+  });
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+</body>
+</html>
