@@ -64,8 +64,8 @@
     "en": "Who is Mohamed Medhat?"
   },
   "about.body": {
-    "ar": "مدرّب وأخصائي تعلّم وتطوير، بخبرة ٥ سنوات في تدريب الموارد البشرية، وأكثر من ١٠ سنوات في المبيعات وخدمة العملاء تدرّج فيها في أدوار قيادية كقائد فريق ومدير مبيعات وخدمة عملاء عبر قطاعات الضيافة والسياحة والمطاعم والكافيهات. يحوّل خبرته الميدانية إلى برامج تدريبية عملية: من تحليل الاحتياج التدريبي، إلى تصميم الحقيبة، إلى التقديم، إلى التقييم والمتابعة.",
-    "en": "A trainer and L&D specialist with 5 years in HR training and over 10 years in sales and customer service, where he grew into leadership roles as team leader and sales & customer service manager across hospitality, tourism, and F&B. He turns hands-on experience into practical training programs: from training needs analysis, to instructional design, to delivery, to evaluation and follow-up."
+    "ar": "مدرّب وأخصائي تعلّم وتطوير، بخبرة ٥ سنوات في تدريب الموارد البشرية، وأكثر من ١٠ سنوات في المبيعات وخدمة العملاء تدرّج فيها في أدوار قيادية كقائد فريق ومدير مبيعات وخدمة عملاء عبر قطاعات الضيافة والسياحة والمطاعم والكافيهات.",
+    "en": "A trainer and L&D specialist with 5 years in HR training and over 10 years in sales and customer service, where he grew into leadership roles as team leader and sales & customer service manager across hospitality, tourism, and F&B."
   },
   "exp.kicker": {
     "ar": "خبراتي",
@@ -87,10 +87,6 @@
     "ar": "مبيعات وخدمة عملاء",
     "en": "Sales & Customer Service"
   },
-  "exp.card1.body": {
-    "ar": "أدوار قيادية كقائد فريق ومدير مبيعات وخدمة عملاء عبر قطاعات مختلفة.",
-    "en": "Leadership roles as team leader and sales & customer service manager across different sectors."
-  },
   "exp.card2.num": {
     "ar": "٥",
     "en": "5"
@@ -102,18 +98,6 @@
   "exp.card2.title": {
     "ar": "تدريب الموارد البشرية",
     "en": "HR Training"
-  },
-  "exp.card2.body": {
-    "ar": "تصميم وتقديم برامج تدريبية وتطوير فرق العمل.",
-    "en": "Designing and delivering training programs and developing teams."
-  },
-  "exp.cert.pre": {
-    "ar": "معتمد ",
-    "en": "Certified: "
-  },
-  "exp.cert.post": {
-    "ar": " (تدريب المدربين)",
-    "en": " (Training of Trainers)"
   },
   "services.kicker": {
     "ar": "خدماتي",
@@ -151,10 +135,6 @@
     "ar": "تحليل الاحتياج",
     "en": "Needs analysis"
   },
-  "services.step1.desc": {
-    "ar": "تحليل الاحتياجات التدريبية",
-    "en": "Training needs analysis"
-  },
   "services.step2.title": {
     "ar": "تصميم الحقيبة",
     "en": "Design"
@@ -166,10 +146,6 @@
   "services.step3.title": {
     "ar": "التقديم",
     "en": "Delivery"
-  },
-  "services.step3.desc": {
-    "ar": "تقديم البرامج التدريبية",
-    "en": "Delivering the programs"
   },
   "services.step4.title": {
     "ar": "التقييم",
@@ -262,5 +238,49 @@
   "footer": {
     "ar": "© محمد مدحت — جميع الحقوق محفوظة",
     "en": "© Mohamed Medhat — All rights reserved"
+  },
+  "reviews.kicker": {
+    "ar": "آراء العملاء",
+    "en": "Reviews"
+  },
+  "reviews.title": {
+    "ar": "ماذا يقول المتدربون",
+    "en": "What our clients say"
+  },
+  "creds.title": {
+    "ar": "المؤهلات والاعتمادات",
+    "en": "Credentials"
+  },
+  "creds.1": {
+    "ar": "بكالوريوس في إدارة الأعمال",
+    "en": "Bachelor's degree in Business Administration"
+  },
+  "creds.2": {
+    "ar": "مدرب معتمد – TVTC",
+    "en": "Certified Trainer, TVTC"
+  },
+  "creds.3": {
+    "ar": "شهادة TOT (تدريب المدربين)",
+    "en": "TOT (Training of Trainers)"
+  },
+  "creds.legend": {
+    "ar": "TVTC: المؤسسة العامة للتدريب التقني والمهني",
+    "en": "TVTC: Technical and Vocational Training Corporation"
+  },
+  "stats.1": {
+    "ar": "متدرب",
+    "en": "Trainees"
+  },
+  "stats.2": {
+    "ar": "برنامج تدريبي",
+    "en": "Training Programs"
+  },
+  "stats.3": {
+    "ar": "ساعة تدريبية",
+    "en": "Training Hours"
+  },
+  "connect.kicker": {
+    "ar": "تواصل معي",
+    "en": "Connect with me"
   }
 }
