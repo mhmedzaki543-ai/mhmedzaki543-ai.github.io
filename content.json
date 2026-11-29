@@ -1,0 +1,266 @@
+{
+  "meta.title": {
+    "ar": "محمد مدحت — مدرّب وخبير تعلّم وتطوير",
+    "en": "Mohamed Medhat — Trainer & L&D Specialist"
+  },
+  "brand": {
+    "ar": "محمد مدحت",
+    "en": "Mohamed Medhat"
+  },
+  "nav.about": {
+    "ar": "نبذة",
+    "en": "About"
+  },
+  "nav.experience": {
+    "ar": "خبراتي",
+    "en": "Experience"
+  },
+  "nav.services": {
+    "ar": "خدماتي",
+    "en": "Services"
+  },
+  "nav.clients": {
+    "ar": "عملائي",
+    "en": "Clients"
+  },
+  "nav.contact": {
+    "ar": "تواصل",
+    "en": "Contact"
+  },
+  "lang.toggle": {
+    "ar": "EN",
+    "en": "عربي"
+  },
+  "hero.name": {
+    "ar": "محمد مدحت",
+    "en": "Mohamed Medhat"
+  },
+  "hero.role1": {
+    "ar": "مدرّب موارد بشرية ومبيعات وخدمة عملاء",
+    "en": "HR, Sales & Customer Service Trainer"
+  },
+  "hero.role2": {
+    "ar": "أخصائي تعلّم وتطوير",
+    "en": "Learning & Development Specialist"
+  },
+  "hero.tagline": {
+    "ar": "تدريب يصنع فرقًا — خبرة من قلب العمل اليومي تتحول إلى برامج عملية ترفع أداء فرقك.",
+    "en": "Training that makes a difference — hands-on experience turned into practical programs that raise your team's performance."
+  },
+  "hero.cta": {
+    "ar": "اطلب استشارتك",
+    "en": "Request a consultation"
+  },
+  "hero.photoAlt": {
+    "ar": "محمد مدحت",
+    "en": "Mohamed Medhat"
+  },
+  "about.kicker": {
+    "ar": "نبذة",
+    "en": "About"
+  },
+  "about.title": {
+    "ar": "من هو محمد مدحت؟",
+    "en": "Who is Mohamed Medhat?"
+  },
+  "about.body": {
+    "ar": "مدرّب وأخصائي تعلّم وتطوير، بخبرة ٥ سنوات في تدريب الموارد البشرية، وأكثر من ١٠ سنوات في المبيعات وخدمة العملاء تدرّج فيها في أدوار قيادية كقائد فريق ومدير مبيعات وخدمة عملاء عبر قطاعات الضيافة والسياحة والمطاعم والكافيهات. يحوّل خبرته الميدانية إلى برامج تدريبية عملية: من تحليل الاحتياج التدريبي، إلى تصميم الحقيبة، إلى التقديم، إلى التقييم والمتابعة.",
+    "en": "A trainer and L&D specialist with 5 years in HR training and over 10 years in sales and customer service, where he grew into leadership roles as team leader and sales & customer service manager across hospitality, tourism, and F&B. He turns hands-on experience into practical training programs: from training needs analysis, to instructional design, to delivery, to evaluation and follow-up."
+  },
+  "exp.kicker": {
+    "ar": "خبراتي",
+    "en": "Experience"
+  },
+  "exp.title": {
+    "ar": "سنوات من العمل الحقيقي",
+    "en": "Years of real work"
+  },
+  "exp.card1.num": {
+    "ar": "+١٠",
+    "en": "10+"
+  },
+  "exp.card1.unit": {
+    "ar": "سنوات",
+    "en": "years"
+  },
+  "exp.card1.title": {
+    "ar": "مبيعات وخدمة عملاء",
+    "en": "Sales & Customer Service"
+  },
+  "exp.card1.body": {
+    "ar": "أدوار قيادية كقائد فريق ومدير مبيعات وخدمة عملاء عبر قطاعات مختلفة.",
+    "en": "Leadership roles as team leader and sales & customer service manager across different sectors."
+  },
+  "exp.card2.num": {
+    "ar": "٥",
+    "en": "5"
+  },
+  "exp.card2.unit": {
+    "ar": "سنوات",
+    "en": "years"
+  },
+  "exp.card2.title": {
+    "ar": "تدريب الموارد البشرية",
+    "en": "HR Training"
+  },
+  "exp.card2.body": {
+    "ar": "تصميم وتقديم برامج تدريبية وتطوير فرق العمل.",
+    "en": "Designing and delivering training programs and developing teams."
+  },
+  "exp.cert.pre": {
+    "ar": "معتمد ",
+    "en": "Certified: "
+  },
+  "exp.cert.post": {
+    "ar": " (تدريب المدربين)",
+    "en": " (Training of Trainers)"
+  },
+  "services.kicker": {
+    "ar": "خدماتي",
+    "en": "Services"
+  },
+  "services.title": {
+    "ar": "ماذا أقدّم",
+    "en": "What I offer"
+  },
+  "services.s1.title": {
+    "ar": "تدريب المبيعات",
+    "en": "Sales Training"
+  },
+  "services.s1.body": {
+    "ar": "برامج عملية ترفع مهارات البيع وتحوّل الفرص إلى نتائج.",
+    "en": "Practical programs that sharpen selling skills and turn opportunities into results."
+  },
+  "services.s2.title": {
+    "ar": "تدريب خدمة العملاء",
+    "en": "Customer Service Training"
+  },
+  "services.s2.body": {
+    "ar": "تجربة عميل مميزة: مهارات التواصل، وحل المشكلات، وبناء الولاء.",
+    "en": "A customer experience that stands out: communication skills, problem solving, and building loyalty."
+  },
+  "services.s3.title": {
+    "ar": "تدريب الموارد البشرية",
+    "en": "HR Training"
+  },
+  "services.s3.body": {
+    "ar": "تطوير فرق العمل ورفع الجاهزية ببرامج مصممة وفق احتياجك.",
+    "en": "Developing teams and raising readiness with programs designed around your needs."
+  },
+  "services.step1.title": {
+    "ar": "تحليل الاحتياج",
+    "en": "Needs analysis"
+  },
+  "services.step1.desc": {
+    "ar": "تحليل الاحتياجات التدريبية",
+    "en": "Training needs analysis"
+  },
+  "services.step2.title": {
+    "ar": "تصميم الحقيبة",
+    "en": "Design"
+  },
+  "services.step2.desc": {
+    "ar": "تصميم الحقائب التدريبية",
+    "en": "Instructional & training-kit design"
+  },
+  "services.step3.title": {
+    "ar": "التقديم",
+    "en": "Delivery"
+  },
+  "services.step3.desc": {
+    "ar": "تقديم البرامج التدريبية",
+    "en": "Delivering the programs"
+  },
+  "services.step4.title": {
+    "ar": "التقييم",
+    "en": "Evaluation"
+  },
+  "services.step4.desc": {
+    "ar": "التقييم والمتابعة",
+    "en": "Evaluation & follow-up"
+  },
+  "services.note": {
+    "ar": "حلول تعلّم وتطوير متكاملة من البداية إلى النهاية، من اللقاء الأول حتى قياس الأثر.",
+    "en": "End-to-end learning & development, from the first meeting to measuring impact."
+  },
+  "clients.kicker": {
+    "ar": "عملائي",
+    "en": "Clients"
+  },
+  "clients.title": {
+    "ar": "جهات عملت معها",
+    "en": "Clients I've worked with"
+  },
+  "sectors.kicker": {
+    "ar": "القطاعات",
+    "en": "Sectors"
+  },
+  "sectors.title": {
+    "ar": "قطاعات درّبت فيها",
+    "en": "Sectors I've trained in"
+  },
+  "sectors.1": {
+    "ar": "الضيافة",
+    "en": "Hospitality"
+  },
+  "sectors.2": {
+    "ar": "السياحة",
+    "en": "Tourism"
+  },
+  "sectors.3": {
+    "ar": "المطاعم والكافيهات",
+    "en": "F&B — Restaurants & Cafes"
+  },
+  "contact.kicker": {
+    "ar": "تواصل",
+    "en": "Contact"
+  },
+  "contact.title": {
+    "ar": "لنعمل معًا",
+    "en": "Let's work together"
+  },
+  "contact.lead": {
+    "ar": "اترك اسمك ورقمك وسأتواصل معك بنفسي.",
+    "en": "Leave your name and number and I'll call you myself."
+  },
+  "contact.name.ph": {
+    "ar": "اسمك",
+    "en": "Your name"
+  },
+  "contact.phone.ph": {
+    "ar": "رقم الجوال",
+    "en": "Your phone number"
+  },
+  "contact.submit": {
+    "ar": "إرسال",
+    "en": "Send"
+  },
+  "contact.note": {
+    "ar": "رقمك في أمان، وسيُستخدم فقط للتواصل معك.",
+    "en": "Your number is safe — it's only used to reach out to you."
+  },
+  "contact.whatsapp": {
+    "ar": "واتساب",
+    "en": "WhatsApp"
+  },
+  "contact.email": {
+    "ar": "البريد الإلكتروني",
+    "en": "Email"
+  },
+  "contact.form.sending": {
+    "ar": "جارٍ الإرسال...",
+    "en": "Sending..."
+  },
+  "contact.form.ok": {
+    "ar": "تم الاستلام! سأتواصل معك قريبًا إن شاء الله.",
+    "en": "Received! I will call you soon."
+  },
+  "contact.form.err": {
+    "ar": "حدثت مشكلة في الإرسال، حاول مرة أخرى أو راسلني على واتساب.",
+    "en": "Something went wrong — try again or message me on WhatsApp."
+  },
+  "footer": {
+    "ar": "© محمد مدحت — جميع الحقوق محفوظة",
+    "en": "© Mohamed Medhat — All rights reserved"
+  }
+}

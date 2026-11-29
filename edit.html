@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>تعديل نصوص الموقع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --night: #181512; --panel: #221d17; --line: #3a3226;
+    --gold: #d3a94e; --gold-deep: #b8912f; --ivory: #efe6d2; --muted: #a79a83;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Almarai', sans-serif; background: var(--night); color: var(--ivory); line-height: 1.8; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 18px 90px; }
+  header { text-align: center; padding: 26px 0 10px; }
+  header h1 { font-size: 1.5rem; color: var(--gold); font-weight: 800; }
+  header p { color: var(--muted); font-size: .88rem; }
+  .box { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin: 18px 0; }
+  .box h2 { font-size: 1rem; color: var(--gold); margin-bottom: 12px; font-weight: 800; }
+  .row { margin-bottom: 14px; }
+  .row label { display: block; font-size: .78rem; color: var(--muted); margin-bottom: 4px; }
+  .row input, .row textarea {
+    width: 100%; background: var(--night); border: 1px solid var(--line);
+    border-radius: 10px; padding: 10px 14px; color: var(--ivory);
+    font-family: inherit; font-size: .92rem; outline: none;
+  }
+  .row input:focus, .row textarea:focus { border-color: var(--gold); }
+  .row textarea { min-height: 74px; resize: vertical; }
+  .row input.en, .row textarea.en { direction: ltr; text-align: left; }
+  .key { font-size: .68rem; color: #6b5f4a; }
+  .btn {
+    display: inline-block; background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+    color: var(--night); padding: 12px 40px; border-radius: 999px;
+    font-weight: 800; font-size: 1rem; border: 0; cursor: pointer; font-family: inherit;
+  }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .savebar {
+    position: fixed; bottom: 0; right: 0; left: 0;
+    background: rgba(24,21,18,.95); backdrop-filter: blur(8px);
+    border-top: 1px solid var(--line); padding: 14px 18px;
+    display: flex; align-items: center; justify-content: center; gap: 16px;
+  }
+  #status { font-size: .85rem; color: var(--muted); }
+  #status.ok { color: #8fce8f; }
+  #status.err { color: #e08f8f; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 18px 0; }
+  summary { cursor: pointer; color: var(--gold); font-weight: 700; font-size: .9rem; }
+  details ol { margin: 10px 18px 4px; color: var(--muted); font-size: .85rem; }
+  details code { background: var(--night); padding: 1px 8px; border-radius: 6px; color: var(--ivory); font-size: .8rem; }
+  .linkrow { text-align: center; margin-top: 8px; }
+  .linkrow a { color: var(--muted); font-size: .8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>تعديل نصوص الموقع</h1>
+    <p>غيّر أي نص بالعربية أو الإنجليزية، ثم اضغط «حفظ ونشر». يظهر التغيير على الموقع خلال دقيقة.</p>
+  </header>
+
+  <div class="box" id="setupBox">
+    <h2>الإعداد (أول مرة فقط)</h2>
+    <div class="row">
+      <label>اسم المستخدم في GitHub</label>
+      <input id="owner" class="en" value="mhmedzaki543-ai">
+    </div>
+    <div class="row">
+      <label>اسم المستودع (repo)</label>
+      <input id="repo" class="en" value="mhmedzaki543-ai.github.io">
+    </div>
+    <div class="row">
+      <label>رمز التعديل الخاص بك (Token)</label>
+      <input id="token" class="en" type="password" placeholder="github_pat_...">
+    </div>
+  </div>
+
+  <details>
+    <summary>كيف أنشئ الرمز؟ (دقيقتان، مرة واحدة)</summary>
+    <ol>
+      <li>إذا كان لديك الرمز الذي أنشأته وقت تجهيز الموقع، فالصقه أعلاه مباشرة.</li>
+      <li>إذا فقدته، أنشئ واحدًا جديدًا: افتح github.com وسجّل دخولك، ثم ادخل على: Settings ← Developer settings ← Personal access tokens ← <b>Tokens (classic)</b> ← Generate new token (classic).</li>
+      <li>اكتب اسمًا (مثلاً «موقعي»)، وفعّل صلاحية <code>repo</code>، واضغط <b>Generate token</b>.</li>
+      <li>انسخ الرمز والصقه أعلاه. يُخزَّن الرمز في متصفحك أنت فقط، ولا يستطيع غيرك رؤيته.</li>
+    </ol>
+  </details>
+
+  <div id="fields"></div>
+</div>
+
+<div class="savebar">
+  <span id="status"></span>
+  <button class="btn" id="saveBtn">حفظ ونشر</button>
+</div>
+
+<script>
+(function () {
+  var GROUPS = [
+    ['عام والقائمة', ['brand','nav.about','nav.experience','nav.services','nav.clients','nav.contact','lang.toggle','meta.title']],
+    ['الرئيسية (بداية الموقع)', ['hero.name','hero.role1','hero.role2','hero.tagline','hero.cta','hero.photoAlt']],
+    ['نبذة عني', ['about.kicker','about.title','about.body']],
+    ['خبراتي', ['exp.kicker','exp.title','exp.card1.num','exp.card1.unit','exp.card1.title','exp.card1.body','exp.card2.num','exp.card2.unit','exp.card2.title','exp.card2.body','exp.cert.pre','exp.cert.post']],
+    ['خدماتي', ['services.kicker','services.title','services.s1.title','services.s1.body','services.s2.title','services.s2.body','services.s3.title','services.s3.body','services.step1.title','services.step1.desc','services.step2.title','services.step2.desc','services.step3.title','services.step3.desc','services.step4.title','services.step4.desc','services.note']],
+    ['عملائي', ['clients.kicker','clients.title']],
+    ['القطاعات', ['sectors.kicker','sectors.title','sectors.1','sectors.2','sectors.3']],
+    ['تواصل', ['contact.kicker','contact.title','contact.lead','contact.name.ph','contact.phone.ph','contact.submit','contact.note','contact.whatsapp','contact.email','contact.form.sending','contact.form.ok','contact.form.err']],
+    ['الفوتر', ['footer']]
+  ];
+  var content = {};
+  var status = document.getElementById('status');
+  var saveBtn = document.getElementById('saveBtn');
+
+  ['owner','repo','token'].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.value = localStorage.getItem('editor_' + id) || '';
+    el.addEventListener('change', function () { localStorage.setItem('editor_' + id, el.value.trim()); });
+  });
+
+  function setStatus(txt, cls) { status.textContent = txt; status.className = cls || ''; }
+
+  function buildFields() {
+    var host = document.getElementById('fields');
+    host.innerHTML = '';
+    GROUPS.forEach(function (g) {
+      var box = document.createElement('div');
+      box.className = 'box';
+      var h = document.createElement('h2');
+      h.textContent = g[0];
+      box.appendChild(h);
+      g[1].forEach(function (key) {
+        var item = content[key];
+        if (!item) return;
+        var row = document.createElement('div');
+        row.className = 'row';
+        var long = (item.ar && item.ar.length > 80) || (item.en && item.en.length > 80);
+        row.innerHTML =
+          '<label><span class="key">' + key + '</span></label>' +
+          '<label>العربية</label>' +
+          (long ? '<textarea data-k="' + key + '" data-l="ar"></textarea>' : '<input data-k="' + key + '" data-l="ar">') +
+          '<label style="margin-top:6px">English</label>' +
+          (long ? '<textarea class="en" data-k="' + key + '" data-l="en"></textarea>' : '<input class="en" data-k="' + key + '" data-l="en">');
+        box.appendChild(row);
+      });
+      host.appendChild(box);
+    });
+    host.querySelectorAll('[data-k]').forEach(function (el) {
+      el.value = content[el.getAttribute('data-k')][el.getAttribute('data-l')] || '';
+    });
+  }
+
+  fetch('content.json').then(function (r) { return r.json(); }).then(function (c) {
+    content = c;
+    buildFields();
+    setStatus('جاهز للتعديل.', '');
+  }).catch(function () {
+    setStatus('تعذّرت قراءة ملف المحتوى.', 'err');
+  });
+
+  saveBtn.addEventListener('click', function () {
+    document.querySelectorAll('[data-k]').forEach(function (el) {
+      content[el.getAttribute('data-k')][el.getAttribute('data-l')] = el.value;
+    });
+    var owner = document.getElementById('owner').value.trim();
+    var repo = document.getElementById('repo').value.trim();
+    var token = document.getElementById('token').value.trim();
+    if (!owner || !repo || !token) {
+      setStatus('أكمل بيانات الإعداد أعلاه أولًا (اسم المستخدم، المستودع، الرمز).', 'err');
+      return;
+    }
+    saveBtn.disabled = true;
+    setStatus('جارٍ الحفظ...', '');
+    var api = 'https://api.github.com/repos/' + owner + '/' + repo + '/contents/content.json';
+    var headers = { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json' };
+    fetch(api, { headers: headers }).then(function (r) {
+      if (!r.ok) throw new Error('read ' + r.status);
+      return r.json();
+    }).then(function (file) {
+      return fetch(api, {
+        method: 'PUT',
+        headers: headers,
+        body: JSON.stringify({
+          message: 'تحديث نصوص الموقع من صفحة التعديل',
+          content: btoa(unescape(encodeURIComponent(JSON.stringify(content, null, 2)))),
+          sha: file.sha
+        })
+      });
+    }).then(function (r) {
+      if (!r.ok) throw new Error('write ' + r.status);
+      setStatus('تم الحفظ! سيظهر على الموقع خلال دقيقة.', 'ok');
+    }).catch(function (e) {
+      setStatus('حدث خطأ (' + e.message + ') — تأكد من الرمز واسم المستودع وحاول مجددًا.', 'err');
+    }).finally(function () {
+      saveBtn.disabled = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>
