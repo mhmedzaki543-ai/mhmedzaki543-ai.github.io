@@ -240,8 +240,9 @@
   .creds .legend{color:var(--muted);font-size:.8rem;border-top:1px dashed var(--line);margin-top:6px;padding-top:8px}
   .rv{max-width:620px;margin:0 auto}
   .rv-view{overflow:hidden;direction:ltr}
-  .rv-track{display:flex;transition:transform .6s ease}
-  .rv-slide{flex:0 0 100%;padding:0 2px}
+  .rv-track{display:flex;align-items:flex-start;transition:transform .6s ease}
+  .rv-view{transition:height .5s ease}
+  .rv-slide{flex:0 0 100%;padding:0 8px}
   .rv-card{position:relative;height:100%;background:linear-gradient(180deg,#261f18,#1e1913);border:1px solid var(--gold-deep);border-radius:20px;padding:34px 24px 20px;direction:rtl;text-align:right}
   .rv-card .q{position:absolute;top:-4px;right:20px;font-family:'Cormorant Garamond',serif;font-size:4.5rem;color:var(--gold);line-height:1}
   .rv-card p{font-family:'Almarai',sans-serif;font-size:1.05rem;line-height:2;color:var(--ivory)}
@@ -256,7 +257,7 @@
   .cc:hover{transform:translateY(-3px);border-color:var(--gold)}
   .cc svg{width:30px;height:30px;fill:var(--gold)}
   .cc b{font-size:1rem;color:var(--gold)}
-  .cc small{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}
+  .cc small{font-size:.7rem;color:var(--muted);white-space:nowrap}
   .connect-title{text-align:center;margin:30px 0 14px}
   @media (max-width:420px){.stat .n{font-size:1.8rem}.stat .l{font-size:.75rem}}
 </style>
@@ -542,7 +543,9 @@
   var st = document.querySelector('.stats');
   if (st) new IntersectionObserver(function(es, o){ es.forEach(function(e){ if (e.isIntersecting) { runCount(); o.disconnect(); } }); }, {threshold: .4}).observe(st);
   var track = document.getElementById('rvTrack'), dots = document.querySelectorAll('#rvDots button'), idx = 0, timer;
-  function go(i){ idx = (i + dots.length) % dots.length; track.style.transform = 'translateX(' + (-idx * 100) + '%)'; dots.forEach(function(b, k){ b.classList.toggle('on', k === idx); }); }
+  function go(i){ idx = (i + dots.length) % dots.length; track.style.transform = 'translateX(' + (-idx * 100) + '%)'; fit(); dots.forEach(function(b, k){ b.classList.toggle('on', k === idx); }); }
+  function fit(){ var s = track.children[idx]; if (s) track.parentNode.style.height = s.offsetHeight + 'px'; }
+  window.addEventListener('resize', fit); window.addEventListener('load', fit); setTimeout(fit, 400); fit();
   function auto(){ clearInterval(timer); timer = setInterval(function(){ go(idx + 1); }, 8000); }
   dots.forEach(function(b, k){ b.addEventListener('click', function(){ go(k); auto(); }); });
   var sx = null;
