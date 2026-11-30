@@ -107,66 +107,6 @@
     "ar": "ماذا أقدّم",
     "en": "What I offer"
   },
-  "services.s1.title": {
-    "ar": "تدريب المبيعات",
-    "en": "Sales Training"
-  },
-  "services.s1.body": {
-    "ar": "برامج عملية ترفع مهارات البيع وتحوّل الفرص إلى نتائج.",
-    "en": "Practical programs that sharpen selling skills and turn opportunities into results."
-  },
-  "services.s2.title": {
-    "ar": "تدريب خدمة العملاء",
-    "en": "Customer Service Training"
-  },
-  "services.s2.body": {
-    "ar": "تجربة عميل مميزة: مهارات التواصل، وحل المشكلات، وبناء الولاء.",
-    "en": "A customer experience that stands out: communication skills, problem solving, and building loyalty."
-  },
-  "services.s3.title": {
-    "ar": "تدريب الموارد البشرية",
-    "en": "HR Training"
-  },
-  "services.s3.body": {
-    "ar": "تطوير فرق العمل ورفع الجاهزية ببرامج مصممة وفق احتياجك.",
-    "en": "Developing teams and raising readiness with programs designed around your needs."
-  },
-  "services.s4.title": {
-    "ar": "تدريب المهارات الشخصية",
-    "en": "Soft Skills Training"
-  },
-  "services.s4.body": {
-    "ar": "برامج Soft Skills عملية تطوّر مهارات التواصل والقيادة والعمل الجماعي وإدارة الوقت.",
-    "en": "Practical soft skills programs that build communication, leadership, teamwork, and time management."
-  },
-  "services.step1.title": {
-    "ar": "تحليل الاحتياج",
-    "en": "Needs analysis"
-  },
-  "services.step2.title": {
-    "ar": "تصميم الحقيبة",
-    "en": "Design"
-  },
-  "services.step2.desc": {
-    "ar": "تصميم الحقائب التدريبية",
-    "en": "Instructional & training-kit design"
-  },
-  "services.step3.title": {
-    "ar": "التقديم",
-    "en": "Delivery"
-  },
-  "services.step4.title": {
-    "ar": "التقييم",
-    "en": "Evaluation"
-  },
-  "services.step4.desc": {
-    "ar": "التقييم والمتابعة",
-    "en": "Evaluation & follow-up"
-  },
-  "services.note": {
-    "ar": "حلول تعلّم وتطوير متكاملة من البداية إلى النهاية، من اللقاء الأول حتى قياس الأثر.",
-    "en": "End-to-end learning & development, from the first meeting to measuring impact."
-  },
   "clients.kicker": {
     "ar": "عملائي",
     "en": "Clients"
@@ -290,5 +230,69 @@
   "creds.4": {
     "ar": "معتمد APTD من ATD",
     "en": "APTD Certified, ATD"
+  },
+  "services.s1.title": {
+    "ar": "التدريب فقط",
+    "en": "Training Only"
+  },
+  "services.s1.body": {
+    "ar": "برامج تدريبية عملية تُقدَّم وفق احتياج جهتك، في المجالات التالية:",
+    "en": "Practical, ready-to-deliver training programs tailored to your organization, across:"
+  },
+  "services.s1.tag1": {
+    "ar": "المبيعات",
+    "en": "Sales"
+  },
+  "services.s1.tag2": {
+    "ar": "خدمة العملاء",
+    "en": "Customer Service"
+  },
+  "services.s1.tag3": {
+    "ar": "الموارد البشرية",
+    "en": "HR"
+  },
+  "services.s1.tag4": {
+    "ar": "المهارات الشخصية",
+    "en": "Soft Skills"
+  },
+  "services.s2.title": {
+    "ar": "التعلّم والتطوير (L&D) من البداية إلى النهاية",
+    "en": "Learning & Development, End to End"
+  },
+  "services.s2.body": {
+    "ar": "شراكة متكاملة تبدأ بفهم احتياجك وتنتهي بقياس الأثر على الأداء.",
+    "en": "A complete partnership: from understanding your need to measuring the impact on performance."
+  },
+  "services.step1.title": {
+    "ar": "تحليل الاحتياج",
+    "en": "Needs analysis"
+  },
+  "services.step1.desc": {
+    "ar": "تحديد الفجوات والأهداف",
+    "en": "Identify gaps and goals"
+  },
+  "services.step2.title": {
+    "ar": "التصميم",
+    "en": "Design"
+  },
+  "services.step2.desc": {
+    "ar": "تصميم الحقائب التدريبية",
+    "en": "Training-kit design"
+  },
+  "services.step3.title": {
+    "ar": "التقديم",
+    "en": "Delivery"
+  },
+  "services.step3.desc": {
+    "ar": "جلسات تفاعلية وعملية",
+    "en": "Interactive, practical sessions"
+  },
+  "services.step4.title": {
+    "ar": "التقييم",
+    "en": "Evaluation"
+  },
+  "services.step4.desc": {
+    "ar": "قياس الأثر والمتابعة",
+    "en": "Impact measurement and follow-up"
   }
 }

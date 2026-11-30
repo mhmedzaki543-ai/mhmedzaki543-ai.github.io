@@ -166,6 +166,8 @@
   }
   .step b { font-size: .92rem; font-weight: 700; display: block; }
   .step span { font-size: .78rem; color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .tag { border: 1px solid var(--gold-deep); color: var(--gold); border-radius: 999px; padding: 5px 14px; font-size: .82rem; font-weight: 700; }
   .services-note { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 22px; }
 
   .clients { overflow: hidden; }
@@ -339,49 +341,41 @@
       <div class="kicker" data-key="services.kicker" data-ar="خدماتي" data-en="Services">Services</div>
       <h2 class="display" data-key="services.title" data-ar="ماذا أقدّم" data-en="What I offer">What I offer</h2>
     </div>
-    <div class="grid cols-3">
+    <div class="grid cols-2">
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></svg></div>
+        <h3 data-key="services.s1.title" data-ar="التدريب فقط" data-en="Training Only">Training Only</h3>
+        <p data-key="services.s1.body" data-ar="برامج تدريبية عملية تُقدَّم وفق احتياج جهتك، في المجالات التالية:" data-en="Practical, ready-to-deliver training programs tailored to your organization, across:">Practical, ready-to-deliver training programs tailored to your organization, across:</p>
+        <div class="tags"><span class="tag" data-key="services.s1.tag1" data-ar="المبيعات" data-en="Sales">Sales</span><span class="tag" data-key="services.s1.tag2" data-ar="خدمة العملاء" data-en="Customer Service">Customer Service</span><span class="tag" data-key="services.s1.tag3" data-ar="الموارد البشرية" data-en="HR">HR</span><span class="tag" data-key="services.s1.tag4" data-ar="المهارات الشخصية" data-en="Soft Skills">Soft Skills</span></div>
+      </div>
       <div class="card reveal">
         <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
-        <h3 data-key="services.s1.title" data-ar="تدريب المبيعات" data-en="Sales Training">Sales Training</h3>
-        <p data-key="services.s1.body" data-ar="برامج عملية ترفع مهارات البيع وتحوّل الفرص إلى نتائج." data-en="Practical programs that sharpen selling skills and turn opportunities into results.">Practical programs that sharpen selling skills and turn opportunities into results.</p>
-      </div>
-      <div class="card reveal">
-        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
-        <h3 data-key="services.s2.title" data-ar="تدريب خدمة العملاء" data-en="Customer Service Training">Customer Service Training</h3>
-        <p data-key="services.s2.body" data-ar="تجربة عميل مميزة: مهارات التواصل، وحل المشكلات، وبناء الولاء." data-en="A customer experience that stands out: communication skills, problem solving, and building loyalty.">A customer experience that stands out: communication skills, problem solving, and building loyalty.</p>
-      </div>
-      <div class="card reveal">
-        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
-        <h3 data-key="services.s3.title" data-ar="تدريب الموارد البشرية" data-en="HR Training">HR Training</h3>
-        <p data-key="services.s3.body" data-ar="تطوير فرق العمل ورفع الجاهزية ببرامج مصممة وفق احتياجك." data-en="Developing teams and raising readiness with programs designed around your needs.">Developing teams and raising readiness with programs designed around your needs.</p>
-      </div>
-      <div class="card reveal">
-        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
-        <h3 data-key="services.s4.title" data-ar="تدريب المهارات الشخصية" data-en="Soft Skills Training">Soft Skills Training</h3>
-        <p data-key="services.s4.body" data-ar="برامج Soft Skills عملية تطوّر مهارات التواصل والقيادة والعمل الجماعي وإدارة الوقت." data-en="Practical soft skills programs that build communication, leadership, teamwork, and time management.">Practical soft skills programs that build communication, leadership, teamwork, and time management.</p>
+        <h3 data-key="services.s2.title" data-ar="التعلّم والتطوير (L&D) من البداية إلى النهاية" data-en="Learning &amp; Development, End to End">Learning &amp; Development, End to End</h3>
+        <p data-key="services.s2.body" data-ar="شراكة متكاملة تبدأ بفهم احتياجك وتنتهي بقياس الأثر على الأداء." data-en="A complete partnership: from understanding your need to measuring the impact on performance.">A complete partnership: from understanding your need to measuring the impact on performance.</p>
       </div>
     </div>
     <div class="process reveal">
       <div class="step">
         <div class="n">1</div>
         <b data-key="services.step1.title" data-ar="تحليل الاحتياج" data-en="Needs analysis">Needs analysis</b>
+        <span data-key="services.step1.desc" data-ar="تحديد الفجوات والأهداف" data-en="Identify gaps and goals">Identify gaps and goals</span>
       </div>
       <div class="step">
         <div class="n">2</div>
-        <b data-key="services.step2.title" data-ar="تصميم الحقيبة" data-en="Design">Design</b>
-        <span data-key="services.step2.desc" data-ar="تصميم الحقائب التدريبية" data-en="Instructional &amp; training-kit design">Instructional &amp; training-kit design</span>
+        <b data-key="services.step2.title" data-ar="التصميم" data-en="Design">Design</b>
+        <span data-key="services.step2.desc" data-ar="تصميم الحقائب التدريبية" data-en="Training-kit design">Training-kit design</span>
       </div>
       <div class="step">
         <div class="n">3</div>
         <b data-key="services.step3.title" data-ar="التقديم" data-en="Delivery">Delivery</b>
+        <span data-key="services.step3.desc" data-ar="جلسات تفاعلية وعملية" data-en="Interactive, practical sessions">Interactive, practical sessions</span>
       </div>
       <div class="step">
         <div class="n">4</div>
         <b data-key="services.step4.title" data-ar="التقييم" data-en="Evaluation">Evaluation</b>
-        <span data-key="services.step4.desc" data-ar="التقييم والمتابعة" data-en="Evaluation &amp; follow-up">Evaluation &amp; follow-up</span>
+        <span data-key="services.step4.desc" data-ar="قياس الأثر والمتابعة" data-en="Impact measurement and follow-up">Impact measurement and follow-up</span>
       </div>
     </div>
-    <p class="services-note reveal" data-key="services.note" data-ar="حلول تعلّم وتطوير متكاملة من البداية إلى النهاية، من اللقاء الأول حتى قياس الأثر." data-en="End-to-end learning &amp; development, from the first meeting to measuring impact.">End-to-end learning &amp; development, from the first meeting to measuring impact.</p>
   </div>
 </section>
 
@@ -427,8 +421,8 @@
       <h2 class="display" data-key="reviews.title" data-ar="ماذا يقول المتدربون" data-en="What our clients say">What our clients say</h2>
     </div>
     <div class="rv reveal">
-      <div class="rv-view"><div class="rv-track" id="rvTrack"><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>شكرا لك استاذ محمد على هذه الدوره الجميله والمعلومات القيمة الفائده للجميع<br>والله يطرح الخير والبركة فيك وفي علمك<br>تمنياتي لك بالتوفيق</p><div class="rv-who"><span class="rv-av">ر</span><span class="rv-name">رشاد</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>جزاك الله خير الجزاء الاستاذ محمد علي هذه العمل الكبير استاذنا الغالي ونحن سعدنا وتشرفنا بوجودنا معكم في هذه الدورة التدريبية الفنية في مجال الفندقة والسياحة اسال الله سبحانه وتعالى أن يعظم أجركم ويبلغكم مقاصدكم في مايحبه ويرضاه ان شاءالله كما اسأله سبحانه وتعالى أن يجمعنا وإياكم دائما علي الخير<br>تحياتنا لكم بالتوفيق</p><div class="rv-who"><span class="rv-av">أ</span><span class="rv-name">ابو عبدالله</span></div></div></div></div></div>
-      <div class="rv-dots" id="rvDots"><button class="on" aria-label="1"></button><button aria-label="2"></button></div>
+      <div class="rv-view"><div class="rv-track" id="rvTrack"><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>شكرا لك استاذ محمد على هذه الدوره الجميله والمعلومات القيمة الفائده للجميع<br>والله يطرح الخير والبركة فيك وفي علمك<br>تمنياتي لك بالتوفيق</p><div class="rv-who"><span class="rv-av">ر</span><span class="rv-name">رشاد</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>جزاك الله خير الجزاء الاستاذ محمد علي هذه العمل الكبير استاذنا الغالي ونحن سعدنا وتشرفنا بوجودنا معكم في هذه الدورة التدريبية الفنية في مجال الفندقة والسياحة اسال الله سبحانه وتعالى أن يعظم أجركم ويبلغكم مقاصدكم في مايحبه ويرضاه ان شاءالله كما اسأله سبحانه وتعالى أن يجمعنا وإياكم دائما علي الخير<br>تحياتنا لكم بالتوفيق</p><div class="rv-who"><span class="rv-av">ا</span><span class="rv-name">ابو عبدالله</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>الطريقة التفاعلية بينك وبين المتدربين عجبتني<br>اسأل الله لك التوفيق والنجاح</p><div class="rv-who"><span class="rv-av">ا</span><span class="rv-name">ابو بكر</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>أكثر شيء عجبني الأنشطة التطبيقية<br>مبدع</p><div class="rv-who"><span class="rv-av">ن</span><span class="rv-name">نواف</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>الله يعطيك العافية ما قصرت ولك جزيل الشكر والتقدير<br>وعجبني توضيحك بطريقة احترافية</p><div class="rv-who"><span class="rv-av">ع</span><span class="rv-name">عبدالله أحمد</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>وفقك الله شرحك ممتاز<br>وعجبني طرح السؤال كأنك عميل مع زملائك</p><div class="rv-who"><span class="rv-av">إ</span><span class="rv-name">إبراهيم حسن</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>جزاك الله خيرا طريقة الشرح متميزة</p><div class="rv-who"><span class="rv-av">ع</span><span class="rv-name">عبدالفتاح</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>حضرت معك برنامج فن الضيافة ومهارات البيع لقطاع المطاعم والمقاهي ٢٥ ساعة<br>شكرا لك جدا يا أستاذ محمد علي المعلومات وصلت بكل تفاهم والتواصل ممتاز<br>جزاك الله كل خير بالتوفيق بإذن الله</p><div class="rv-who"><span class="rv-av">ع</span><span class="rv-name">علي</span></div></div></div><div class="rv-slide"><div class="rv-card"><span class="q">”</span><p>شكرا جزيلا يا أستاذ محمد علي على مجهودك<br>بالتوفيق دائما يا رب</p><div class="rv-who"><span class="rv-av">س</span><span class="rv-name">سعود</span></div></div></div></div></div>
+      <div class="rv-dots" id="rvDots"><button class="on" aria-label="1"></button><button aria-label="2"></button><button aria-label="3"></button><button aria-label="4"></button><button aria-label="5"></button><button aria-label="6"></button><button aria-label="7"></button><button aria-label="8"></button><button aria-label="9"></button></div>
     </div>
   </div>
 </section>
