@@ -131,6 +131,14 @@
     "ar": "تطوير فرق العمل ورفع الجاهزية ببرامج مصممة وفق احتياجك.",
     "en": "Developing teams and raising readiness with programs designed around your needs."
   },
+  "services.s4.title": {
+    "ar": "تدريب المهارات الشخصية",
+    "en": "Soft Skills Training"
+  },
+  "services.s4.body": {
+    "ar": "برامج Soft Skills عملية تطوّر مهارات التواصل والقيادة والعمل الجماعي وإدارة الوقت.",
+    "en": "Practical soft skills programs that build communication, leadership, teamwork, and time management."
+  },
   "services.step1.title": {
     "ar": "تحليل الاحتياج",
     "en": "Needs analysis"
